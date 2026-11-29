@@ -1,0 +1,34 @@
+{
+  "prime": 11777,
+  "r": 23,
+  "delta": "1/32",
+  "divisor": 512,
+  "forcedResidues": [
+    0
+  ],
+  "moduli": [
+    "2",
+    "16",
+    "512",
+    "65536",
+    "33554432",
+    "11777"
+  ],
+  "testedMultiples": 64129,
+  "ballMultipliers": [
+    253,
+    897,
+    1150,
+    1794,
+    2047,
+    64129
+  ],
+  "firstNondivisibleMultiplier": 64129,
+  "N23": "32834048",
+  "countingCounts": [
+    1,
+    2,
+    2
+  ],
+  "countingHeight": "524288"
+}

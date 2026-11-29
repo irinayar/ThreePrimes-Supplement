@@ -50,3 +50,7 @@ Programs and outputs are finite computations in stated ranges; a matching output
 `MANIFEST_SHA256.txt` lists the SHA-256 of every file of this folder except itself.
 
 Article versions mentioned above (local manuscripts, not part of this repository): v8 = sharp comparison under ⌈Δ⌉ ≤ ηα and the first counterexample (η = 16.03); v9 = counterexample at η = log₂m, combined bound, exact criterion for tuned sets, sharpness data on 1594 exact least elements; v10 = exact counting bound (Theorem 3.2) and the Lean module `ThreePrimesExactM5`.
+
+## Exact list for the third-prime example
+
+For S = {2, 11777}, radius 1/32 and r = 23 (the proposition on N_r exceeding the counting height): `programs/nr_counterexample/check.cjs` (Node.js 18+, exact BigInt arithmetic) tests every multiplier of the universal divisor 512 up to 64129 and lists the six ball elements, with N_23(1/32) = 32834048. Output: `outputs/nr_counterexample.json`; details in `programs/nr_counterexample/README.md`. The program was written with OpenAI ChatGPT; a separate recomputation in Perl by Anthropic Claude gave the same numbers.
