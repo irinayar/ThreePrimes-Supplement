@@ -1,0 +1,28 @@
+S={2,3}: H computed for m=2..36 (35 values); H>D*m^c* in 0 of them; max log2(H/(D m^c*)) for m>=10: -1.81 at m=13
+  m=2 theta: T=2^16 c=6 base=8 theta=1.55; T=2^20 c=6 base=128 theta=1.34; T=2^23 c=6 base=1.02E+03 theta=1.34;
+  m=3 theta: T=2^16 c=5 base=4.21 theta=1.27; T=2^20 c=5 base=67.4 theta=1.15; T=2^23 c=7 base=15 theta=6.37;
+  m=4 theta: T=2^16 c=5 base=1 theta=1.56; T=2^20 c=5 base=16 theta=1.09; T=2^23 c=7 base=2 theta=8.16;
+  m=5 theta: T=2^16 c=5 base=0.328 theta=1.81; T=2^20 c=5 base=5.24 theta=1.55; T=2^23 c=7 base=0.419 theta=14.93;
+  m=6 theta: T=2^16 c=5 base=0.132 theta=1.26; T=2^20 c=6 base=0.176 theta=17.03; T=2^23 c=7 base=0.117 theta=25.98;
+  m=7 theta: T=2^16 c=5 base=0.0609 theta=0.38; T=2^20 c=7 base=0.00497 theta=269.06; T=2^23 c=7 base=0.0398 theta=42.72;
+  m=8 theta: T=2^16 c=4 base=0.5 theta=2.16; T=2^20 c=6 base=0.0312 theta=32.24; T=2^23 c=6 base=0.25 theta=4.13;
+  m=9 theta: T=2^16 c=4 base=0.312 theta=2.34; T=2^20 c=6 base=0.0154 theta=38.56; T=2^23 c=6 base=0.123 theta=4.94;
+S={2,5}: H computed for m=2..60 (59 values); H>D*m^c* in 0 of them; max log2(H/(D m^c*)) for m>=10: -0.77 at m=11
+  m=2 theta: T=2^16 c=5 base=32 theta=1.09; T=2^20 c=6 base=128 theta=1.76; T=2^23 c=6 base=1.02E+03 theta=1.13;
+  m=3 theta: T=2^16 c=5 base=4.21 theta=1.18; T=2^20 c=6 base=11.2 theta=2.20; T=2^23 c=7 base=15 theta=4.29;
+  m=4 theta: T=2^16 c=5 base=1 theta=0.97; T=2^20 c=6 base=2 theta=2.40; T=2^23 c=7 base=2 theta=5.20;
+  m=5 theta: T=2^16 c=5 base=0.328 theta=4.09; T=2^20 c=6 base=0.524 theta=5.65; T=2^23 c=6 base=4.19 theta=1.29;
+  m=6 theta: T=2^16 c=5 base=0.132 theta=3.89; T=2^20 c=6 base=0.176 theta=6.09; T=2^23 c=6 base=1.4 theta=1.42;
+  m=7 theta: T=2^16 c=5 base=0.0609 theta=2.79; T=2^20 c=6 base=0.0696 theta=4.61; T=2^23 c=6 base=0.557 theta=1.36;
+  m=8 theta: T=2^16 c=5 base=0.0312 theta=2.02; T=2^20 c=5 base=0.5 theta=0.67; T=2^23 c=5 base=4 theta=0.92;
+  m=9 theta: T=2^16 c=5 base=0.0173 theta=1.38; T=2^20 c=5 base=0.277 theta=0.78; T=2^23 c=5 base=2.22 theta=1.01;
+S={3,5}: H computed for m=2..60 (59 values); H>D*m^c* in 0 of them; max log2(H/(D m^c*)) for m>=10: -1.22 at m=10
+  m=2 theta: T=2^16 c=5 base=32 theta=1.55; T=2^20 c=6 base=128 theta=3.85; T=2^23 c=6 base=1.02E+03 theta=1.51;
+  m=3 theta: T=2^16 c=4 base=25.3 theta=1.18; T=2^20 c=5 base=67.4 theta=1.39; T=2^23 c=6 base=89.9 theta=3.42;
+  m=4 theta: T=2^16 c=4 base=8 theta=1.53; T=2^20 c=5 base=16 theta=1.87; T=2^23 c=6 base=16 theta=4.88;
+  m=5 theta: T=2^16 c=4 base=3.28 theta=3.30; T=2^20 c=5 base=5.24 theta=4.67; T=2^23 c=5 base=41.9 theta=1.14;
+  m=6 theta: T=2^16 c=4 base=1.58 theta=3.24; T=2^20 c=5 base=2.11 theta=4.79; T=2^23 c=5 base=16.9 theta=1.14;
+  m=7 theta: T=2^16 c=4 base=0.853 theta=3.02; T=2^20 c=5 base=0.975 theta=4.74; T=2^23 c=5 base=7.8 theta=1.14;
+  m=8 theta: T=2^16 c=4 base=0.5 theta=3.13; T=2^20 c=5 base=0.5 theta=5.03; T=2^23 c=5 base=4 theta=1.20;
+  m=9 theta: T=2^16 c=4 base=0.312 theta=3.11; T=2^20 c=5 base=0.277 theta=5.00; T=2^23 c=5 base=2.22 theta=1.18;
+2 s

@@ -54,3 +54,44 @@ Article versions mentioned above (local manuscripts, not part of this repository
 ## Exact list for the third-prime example
 
 For S = {2, 11777}, radius 1/32 and r = 23 (the proposition on N_r exceeding the counting height): `programs/nr_counterexample/check.cjs` (Node.js 18+, exact BigInt arithmetic) tests every multiplier of the universal divisor 512 up to 64129 and lists the six ball elements, with N_23(1/32) = 32834048. Output: `outputs/nr_counterexample.json`; details in `programs/nr_counterexample/README.md`. The program was written with OpenAI ChatGPT; a separate recomputation in Perl by Anthropic Claude gave the same numbers.
+
+## Additional programs (added 2026-12-01)
+
+Programs which the ThreePrimes article used and which were not yet here. They were written by Claude during the work on the article and collected from its working folders. They were rerun on 2026-12-01 by the same agent: this checks that the printed numbers come from this code; it is not an independent reproduction. Check letters (C), (F), (H) are those of the article's verification section.
+
+C#: .NET 9, one console project per folder, run as above. `<outputs>` means the `outputs` folder of this repository.
+
+| Program | Where in the article | Arguments |
+|---|---|---|
+| `programs/wp` | the exact counting bound, part (iii) of the remark; check (F) | `<outputs>`, or `scan <primes> <kmax>` |
+| `programs/wp13` | check (F): least elements against the counting bounds and the model H | `<outputs>` |
+| `programs/nrana` | check (F): third-prime rows | the three `third_prime_N_r_S*.txt` files |
+| `programs/crit` | numerical checks at the end of the proposition on the exact criterion | none (random points, fixed seeds) |
+| `programs/mp` | exact scans of sets with all a_p = 1, first scan | list of n, default 3 to 9 |
+| `programs/mixed_family_scan` (already here) | the same, second scan, over all real eta; check (C): the search of about 6·10^7 mixed cases at eta = log2 m | `family <list of n>`; `mixed0 4 2000`, `mixed0 5 1500`, `mixed0 6 1500` |
+| `programs/nr2` | floating-point tests after the covering remark: packing inequality and first heights | none |
+| `programs/nr3` | greatest common divisor below D m^c* in 153 cases; the quotient theta of the energy test | none |
+| `programs/modelh` | the independence model H at the records | `records_S*.txt` files |
+| `scripts/*.pl`, `scripts/*.awk` | check (H): validation, gap summaries, fits, structure of the records | record files |
+| `scripts/numchk.pl` | exact recheck of several printed numbers | none |
+
+`wp` and `wp13` take the three base lists from the folder given and the other lists as further arguments.
+
+The record-count model uses `record_poisson`. The ratios of the article are obtained with `dotnet run -c Release -- <p,q> <offset> <end> 800`, where `<end>` is 14.025764683 (2,3), 15.801563429 (2,5), 19.428508911 (3,5), 16.590608999 (2,7), 19.212433611 (3,7), 21.818812970 (5,7), `<offset>` is 0.5 or 1, and the ratio is the observed number of records after the first (95, 89, 116, 109, 95, 113) divided by the total which the program prints.
+
+| Output file | Compared with | Result |
+|---|---|---|
+| `wp_1594.txt` (the three base lists, single primes, `S2-5_k2-146`, `S3-5_k2-150`) | the earlier run | identical; 1594 records, 9 collision tests |
+| `wp13_6550.txt` (the base lists, all `lattice2` lists, single primes) | the earlier run | identical; 6550 records, 7 witness-only rows skipped |
+| `nrana.txt` | the earlier run | identical |
+| `nr2.txt` | the earlier run | identical; 4190 checks, 2480 triples |
+| `nr3.txt` | the earlier run | identical apart from the running time; 153 cases |
+| `crit.txt` | the numbers printed in the article | agree |
+| `mp_n3-9.txt`, and n = 10, 11, 12 run separately | the largest values printed | agree; the number of cases depends on the offset ranges chosen |
+| `mixed_family_scan_family_3-9.txt` | -- | `family` mode, n = 3 to 9 (stopped by a time limit); the largest values are negative as stated |
+| `mixed_family_scan_mixed0_runs.txt` | the earlier run lines | identical; 11990000 + 18925500 + 30393000 = 61308500 cases, no violation |
+| `modelh.txt` | -- | runs; not compared line by line |
+| `validate.txt` | the article | 5271 and 71 values matched, 0 mismatches |
+| `record_poisson_runs.txt` | the ratios of the article | agree |
+
+Not included: a separate program for the model H of check (H), if one differs from `programs/modelh`.

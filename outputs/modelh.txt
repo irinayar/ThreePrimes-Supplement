@@ -1,0 +1,7 @@
+records compared: 300
+all: n=300 mean error -1.30 bits, sd 5.75, rms 5.90, min -36.7, max 28.2; mean relative error -0.9 %
+ell >= 5: n=271 mean error -1.41 bits, sd 5.97, rms 6.13, min -36.7, max 28.2; mean relative error -0.5 %
+5 <= ell < 8: n=28 mean error +0.17 bits, sd 4.41, rms 4.42, min -7.7, max 12.0; mean relative error +1.4 %
+8 <= ell < 11: n=74 mean error -1.20 bits, sd 2.65, rms 2.91, min -17.3, max 3.6; mean relative error -1.1 %
+11 <= ell < 14: n=86 mean error -0.69 bits, sd 4.54, rms 4.60, min -24.3, max 22.9; mean relative error -0.2 %
+ell >= 14: n=83 mean error -2.87 bits, sd 8.87, rms 9.32, min -36.7, max 28.2; mean relative error -0.8 %

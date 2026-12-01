@@ -1,0 +1,4 @@
+S2-3: existing rows: 1293, matched: 1293, mismatched: 0, beyond the record list: 0
+S2-5: existing rows: 1979, matched: 1979, mismatched: 0, beyond the record list: 0
+S3-5: existing rows: 1999, matched: 1999, mismatched: 0, beyond the record list: 0
+S2-3-5: existing rows: 71, matched: 71, mismatched: 0, beyond the record list: 0

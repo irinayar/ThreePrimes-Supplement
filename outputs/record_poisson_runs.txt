@@ -1,0 +1,12 @@
+S={2,3} off=0.5 lend=14.025764683 expected=104.1 observed=95 ratio=0.913
+S={2,3} off=1 lend=14.025764683 expected=87.2 observed=95 ratio=1.089
+S={2,5} off=0.5 lend=15.801563429 expected=113.1 observed=89 ratio=0.787
+S={2,5} off=1 lend=15.801563429 expected=93.0 observed=89 ratio=0.957
+S={3,5} off=0.5 lend=19.428508911 expected=138.1 observed=116 ratio=0.840
+S={3,5} off=1 lend=19.428508911 expected=112.5 observed=116 ratio=1.031
+S={2,7} off=0.5 lend=16.590608999 expected=115.1 observed=109 ratio=0.947
+S={2,7} off=1 lend=16.590608999 expected=93.5 observed=109 ratio=1.166
+S={3,7} off=0.5 lend=19.212433611 expected=124.0 observed=95 ratio=0.766
+S={3,7} off=1 lend=19.212433611 expected=98.6 observed=95 ratio=0.963
+S={5,7} off=0.5 lend=21.818812970 expected=133.6 observed=113 ratio=0.846
+S={5,7} off=1 lend=21.818812970 expected=103.7 observed=113 ratio=1.090

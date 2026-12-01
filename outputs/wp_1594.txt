@@ -1,0 +1,50 @@
+records: 1594
+S={2}: n=399 (k>=20: 381); mean over k>=20 of (log2 bound - log2 u): Thm3.1 21.2, exact-uniform 0.0, exact-weighted 0.0, best-a weighted 0.0, heuristic H 0.0; gain Thm3.1 -> weighted 21.2 bits; mean log2(1/r) of the least element per coordinate 0.00
+   last k=400: log2 u=16.00  Thm3.1 45.0  L 84  uniform 16.0  weighted 16.0  best-a 16.0  H 16.0
+S={2,3}: n=99 (k>=20: 81); mean over k>=20 of (log2 bound - log2 u): Thm3.1 41.8, exact-uniform 22.8, exact-weighted 22.8, best-a weighted 22.8, heuristic H 3.7; gain Thm3.1 -> weighted 19.0 bits; mean log2(1/r) of the least element per coordinate 1.22
+     k=20: log2 u=18.58  H=18.9 (H-u=+0.3)  exact bound 31.5  Thm3.1 49.6
+     k=40: log2 u=41.21  H=41.3 (H-u=+0.1)  exact bound 57.9  Thm3.1 74.3
+     k=60: log2 u=48.98  H=49.7 (H-u=+0.7)  exact bound 68.5  Thm3.1 89.3
+     k=80: log2 u=57.04  H=63.5 (H-u=+6.4)  exact bound 84.9  Thm3.1 102.3
+     k=100: log2 u=57.05  H=66.1 (H-u=+9.1)  exact bound 88.4  Thm3.1 112.3
+   last k=100: log2 u=57.05  Thm3.1 112.3  L 164  uniform 88.4  weighted 88.4  best-a 88.4  H 66.1
+S={2,3,5}: n=23 (k>=20: 5); mean over k>=20 of (log2 bound - log2 u): Thm3.1 67.5, exact-uniform 49.1, exact-weighted 49.1, best-a weighted 49.1, heuristic H 12.4; gain Thm3.1 -> weighted 18.4 bits; mean log2(1/r) of the least element per coordinate 0.88
+     k=20: log2 u=31.51  H=44.4 (H-u=+12.9)  exact bound 72.7  Thm3.1 97.9
+     k=24: log2 u=43.79  H=50.9 (H-u=+7.1)  exact bound 90.4  Thm3.1 109.9
+   last k=24: log2 u=43.79  Thm3.1 109.9  L 154  uniform 90.4  weighted 90.4  best-a 90.4  H 50.9
+S={2,5}: n=126 (k>=20: 108); mean over k>=20 of (log2 bound - log2 u): Thm3.1 41.3, exact-uniform 19.9, exact-weighted 19.9, best-a weighted 19.9, heuristic H 3.3; gain Thm3.1 -> weighted 21.5 bits; mean log2(1/r) of the least element per coordinate 1.50
+     k=20: log2 u=15.93  H=16.3 (H-u=+0.4)  exact bound 27.9  Thm3.1 42.3
+     k=40: log2 u=24.99  H=28.6 (H-u=+3.6)  exact bound 43.3  Thm3.1 63.3
+     k=60: log2 u=24.99  H=40.8 (H-u=+15.8)  exact bound 64.5  Thm3.1 77.3
+     k=80: log2 u=51.00  H=48.6 (H-u=-2.4)  exact bound 68.2  Thm3.1 88.3
+     k=100: log2 u=51.00  H=50.8 (H-u=-0.2)  exact bound 71.1  Thm3.1 97.3
+     k=120: log2 u=51.00  H=64.5 (H-u=+13.5)  exact bound 73.5  Thm3.1 105.3
+     k=127: log2 u=65.59  H=66.2 (H-u=+0.6)  exact bound 88.2  Thm3.1 107.3
+   last k=127: log2 u=65.59  Thm3.1 107.3  L 154  uniform 88.2  weighted 88.2  best-a 88.2  H 66.2
+S={3}: n=399 (k>=20: 381); mean over k>=20 of (log2 bound - log2 u): Thm3.1 16.4, exact-uniform 0.0, exact-weighted 0.0, best-a weighted 0.0, heuristic H 0.0; gain Thm3.1 -> weighted 16.4 bits; mean log2(1/r) of the least element per coordinate 0.00
+   last k=400: log2 u=14.26  Thm3.1 32.3  L 84  uniform 14.3  weighted 14.3  best-a 14.3  H 14.3
+S={3,5}: n=149 (k>=20: 131); mean over k>=20 of (log2 bound - log2 u): Thm3.1 41.5, exact-uniform 18.9, exact-weighted 18.9, best-a weighted 18.9, heuristic H 6.8; gain Thm3.1 -> weighted 22.5 bits; mean log2(1/r) of the least element per coordinate 1.57
+     k=20: log2 u=9.33  H=13.9 (H-u=+4.5)  exact bound 25.5  Thm3.1 34.9
+     k=40: log2 u=25.36  H=25.9 (H-u=+0.6)  exact bound 29.9  Thm3.1 50.7
+     k=60: log2 u=25.36  H=28.3 (H-u=+2.9)  exact bound 44.1  Thm3.1 61.7
+     k=80: log2 u=27.36  H=29.9 (H-u=+2.6)  exact bound 46.6  Thm3.1 69.7
+     k=100: log2 u=27.36  H=42.5 (H-u=+15.2)  exact bound 48.5  Thm3.1 77.7
+     k=120: log2 u=27.36  H=44.1 (H-u=+16.7)  exact bound 50.1  Thm3.1 83.7
+     k=140: log2 u=46.03  H=46.3 (H-u=+0.2)  exact bound 65.5  Thm3.1 88.6
+     k=150: log2 u=46.03  H=46.8 (H-u=+0.7)  exact bound 66.2  Thm3.1 90.6
+   last k=150: log2 u=46.03  Thm3.1 90.6  L 126  uniform 66.2  weighted 66.2  best-a 66.2  H 46.8
+S={5}: n=399 (k>=20: 381); mean over k>=20 of (log2 bound - log2 u): Thm3.1 13.0, exact-uniform 0.0, exact-weighted 0.0, best-a weighted 0.0, heuristic H 0.0; gain Thm3.1 -> weighted 13.0 bits; mean log2(1/r) of the least element per coordinate 0.00
+   last k=400: log2 u=9.29  Thm3.1 25.3  L 84  uniform 9.3  weighted 9.3  best-a 9.3  H 9.3
+coordinates of the least elements with q | u exactly (distance 0): 108 of 1948
+weighted strictly smaller than uniform exact in 0 records (largest gain 0.00 bits)
+u <= U_w violated in 0 records; U_w <= U_u violated in 0; weighted <= Thm3.1 violated in 0; uniform exact <= Thm3.1 violated in 0
+  collision test S={2,3} k=9: N0=6561, points=6562, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={2,3} k=14: N0=38416, points=38417, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={2,5} k=11: N0=1331, points=1332, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={2,5} k=16: N0=1048576, points=1048577, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={3,5} k=12: N0=1728, points=1729, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={3,5} k=17: N0=4913, points=4914, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={3,5} k=27: N0=531441, points=531442, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={3,5} k=32: N0=1048576, points=1048577, collision found: True, P_S(k') < 1/m verified: True
+  collision test S={3,5} k=37: N0=1874161, points=1874162, collision found: True, P_S(k') < 1/m verified: True
+collision tests: 9 cases, 0 failures

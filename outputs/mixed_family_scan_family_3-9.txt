@@ -1,0 +1,7 @@
+n=3: (m,S) cases=21840, breakpoints scanned=1466413, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -3.739710E-001 at off=-30 c=3 mask=7 K=90 t=0.021254 M=63
+n=4: (m,S) cases=57239, breakpoints scanned=5404009, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -8.547745E-003 at off=-60 c=4 mask=15 K=272 t=0.000221 M=208
+n=5: (m,S) cases=102102, breakpoints scanned=13293085, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -2.119690E-005 at off=-60 c=5 mask=31 K=650 t=0.000000 M=525
+n=6: (m,S) cases=143429, breakpoints scanned=24830290, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -2.116193E-008 at off=-100 c=6 mask=63 K=1332 t=0.000000 M=1116
+n=7: (m,S) cases=160446, breakpoints scanned=35699685, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -3.159860E-012 at off=-100 c=7 mask=127 K=2450 t=0.000000 M=2107
+n=8: (m,S) cases=143429, breakpoints scanned=40078926, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -1.851981E-016 at off=-150 c=8 mask=255 K=4160 t=0.000000 M=3648
+n=9: (m,S) cases=102102, breakpoints scanned=35112382, violations=0; max over all real eta in [log2 m, log2 m + 2] of Delta+M-L = -2.714319E-021 at off=-300 c=9 mask=511 K=6642 t=0.000000 M=5913

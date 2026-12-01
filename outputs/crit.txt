@@ -1,0 +1,15 @@
+constants over eta>=7, gamma<2, s<1/(eta+1): max (eta+2)^2 c1..c5 = 0.9999 0.0286 0.4065 0.7702 0.0068; max sum = 1.5542; sufficiency test N<=2-4/(eta+2): 8604883 points, Psi<=0 in 0, Lo>Psi in 0, min Psi*(eta+2)/(2-N) = 0.7093
+boundary scan: 20000000 cases; strong necessary condition (1-c)(eta+2)+2s(eta+1)+gamma<2 failed in 0; sup over Psi<=0 of (2-N-gamma)*eta = 0.9975 (at eta=95.63); so N+gamma < 2 - kappa/eta with kappa >= that value is sufficient on this sample
+m=66922 B=66919: eta=16.030193 s=6.468E-005 c=0.969872 gamma=0.002721 Psi=0.077771 N=0.5454 (necessary: N<2) Lo=0.077770
+m=1051 B=1051: eta=10.037547 s=0.000E+000 c=0.962453 gamma=0.210104 Psi=0.105073 N=0.4520 (necessary: N<2) Lo=0.105072
+m=1066422 B=1066411: eta=20.024347 s=1.488E-005 c=0.975668 gamma=0.001180 Psi=0.064512 N=0.5365 (necessary: N<2) Lo=0.064512
+m=1085936136 B=1085936129: eta=30.016292 s=9.300E-009 c=0.983708 gamma=0.005916 Psi=0.045075 N=0.5216 (necessary: N<2) Lo=0.045075
+m=1108932736100 B=1108932736097: eta=40.012309 s=3.901E-012 c=0.987691 gamma=0.002820 Psi=0.034689 N=0.5171 (necessary: N<2) Lo=0.034689
+eta=16.030193 s=0 c=0.9699 gamma=0.0027: Psi=0.077923 Ub=0.080675 Lo=0.077922
+eta=16.0302 s=0 c=0.9699 gamma=0.5: Psi=0.050172 Ub=0.053094 Lo=0.050172
+eta=40 s=0 c=0.99 gamma=0.5: Psi=0.025160 Ub=0.025714 Lo=0.025160
+eta=5 s=0.1 c=0.5 gamma=0.3: Psi=-0.448960 Ub=-0.428571 Lo=-0.448995
+cases=3000000: max |Direct - closed form| = 6.40E-012
+Psi > 0 in 10596 cases; necessary condition N=(1-c)(eta+2)+2s(eta+1) < 2 failed in 0; max N over Psi>0 = 1.971311; min N over Psi<=0 = 0.028088
+upper bound Psi <= Ub violated in 0 cases (max Ub - Psi = 5.755E-001); lower bound Lo <= Psi violated in 0 of 2996858 valid cases (max Psi - Lo = 1.054E-001); Lo > 0 (sufficient) in 10585
+Psi nonincreasing in K violated in 0 of 300000 cases

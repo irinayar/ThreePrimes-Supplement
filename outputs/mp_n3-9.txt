@@ -1,0 +1,7 @@
+n=3: offsets +-150, tested=522158 violations(excess>0)=0; max excess = -1.231102E-001 at off=-9 c=3 mask=7 excess=-1.231102E-001 slack=4.635396E-002 aS=1.004582 M=63 L=90
+n=4: offsets +-150, tested=961870 violations(excess>0)=0; max excess = -5.991153E-003 at off=-39 c=4 mask=15 excess=-5.991153E-003 slack=2.555982E-003 aS=1.000094 M=208 L=272
+n=5: offsets +-150, tested=1425138 violations(excess>0)=0; max excess = -1.397361E-005 at off=-39 c=5 mask=31 excess=-1.397361E-005 slack=5.589446E-006 aS=1.000000 M=525 L=650
+n=6: offsets +-150, tested=1727440 violations(excess>0)=0; max excess = -2.116193E-008 at off=-87 c=6 mask=63 excess=-2.116193E-008 slack=1.020307E-008 aS=1.000000 M=1116 L=1332
+n=7: offsets +-150, tested=1727440 violations(excess>0)=0; max excess = -2.688316E-012 at off=-78 c=7 mask=127 excess=-2.688316E-012 slack=1.289059E-012 aS=1.000000 M=2107 L=2450
+n=8: offsets +-900, tested=8503638 violations(excess>0)=0; max excess = -1.851981E-016 at off=-172 c=8 mask=255 excess=-1.851981E-016 slack=7.758299E-017 aS=1.000000 M=3648 L=4160
+n=9: offsets +-900, tested=5739370 violations(excess>0)=0; max excess = -2.714319E-021 at off=-284 c=9 mask=511 excess=-2.714319E-021 slack=1.189193E-021 aS=1.000000 M=5913 L=6642
