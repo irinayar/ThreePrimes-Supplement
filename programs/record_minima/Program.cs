@@ -70,7 +70,7 @@ class P {
   static List<BigInteger> Coords(int[] S, int[] a, BigInteger bound, BigInteger m) { var qs = new List<BigInteger>(); for (int i = 0; i < S.Length; i++) for (int n = a[i] + 1; ; n++) { var q = Pow(S[i], n * n); if (q > bound * m) break; qs.Add(q); } return qs; }
   // exact counting bound (Theorem 3.5): c* = least c with C(c) <= c, N0 = m^c*
   static BigInteger CountBound(int[] S, int[] a, BigInteger D, BigInteger m, out int cstar) {
-    int c = 0; for (int it = 0; it < 100000; it++) { int C = Coords(S, a, D * BigInteger.Pow(m, c), m).Count; if (C <= c) { cstar = c; return BigInteger.Pow(m, c); } c = C; if (c > 4000) break; } cstar = c; return BigInteger.Pow(m, c);
+    int c = 0; for (int it = 0; it < 100000; it++) { int C = Coords(S, a, D * BigInteger.Pow(m, c), m).Count; if (C <= c) { cstar = c; return BigInteger.Pow(m, c); } c = C; if (c > 4000) throw new InvalidOperationException("CountBound: size guard reached, no bound is proved"); } throw new InvalidOperationException("CountBound: iteration guard reached, no bound is proved");
   }
   static BigInteger[][] InitOrig(BigInteger D, List<BigInteger> qs) { int c = qs.Count; var o = new BigInteger[c + 1][]; o[0] = new BigInteger[c + 1]; o[0][0] = 1; for (int i = 0; i < c; i++) o[0][i + 1] = D; for (int i = 0; i < c; i++) { o[i + 1] = new BigInteger[c + 1]; o[i + 1][i + 1] = qs[i]; } return o; }
   static BigInteger[][] ScaledBasis(BigInteger[][] o, List<BigInteger> qs, BigInteger Bc, BigInteger Lq) { int c = qs.Count; var b = new BigInteger[c + 1][]; for (int r = 0; r <= c; r++) { b[r] = new BigInteger[c + 1]; b[r][0] = o[r][0] * Lq * A; for (int i = 0; i < c; i++) b[r][i + 1] = o[r][i + 1] * Bd * Bc * (Lq / qs[i]); } return b; }

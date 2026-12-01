@@ -95,3 +95,7 @@ The record-count model uses `record_poisson`. The ratios of the article are obta
 | `record_poisson_runs.txt` | the ratios of the article | agree |
 
 Not included: a separate program for the model H of check (H), if one differs from `programs/modelh`.
+
+## Change of 2026-12-01: guards of `CountBound`
+
+In `least_elements_lattice`, `least_elements_lattice2`, `lattice_second_vector` and `record_minima` the function `CountBound` had emergency guards (100000 iterations; 4000 bits, or c > 4000 in `record_minima`) which returned a power without confirming the counting condition. They now stop with an error. A comparison of the printed lines of `least_elements_lattice2` (`2,3 2 30`) and `record_minima` (`2,3 40 2000000 n=12`) before and after the change shows no difference except the running time. None of the recorded outputs reached a guard.

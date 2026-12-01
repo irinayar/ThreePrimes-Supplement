@@ -13,7 +13,7 @@ class P {
   static List<BigInteger> Coords(int[] S, int[] a, BigInteger bound, int R) { var qs = new List<BigInteger>(); for (int i = 0; i < S.Length; i++) for (int n = a[i] + 1; ; n++) { var q = Pow(S[i], n * n); if (q > bound * R) break; qs.Add(q); } return qs; }
   // exact counting bound: least N0 with m^{|C(N0)|} <= N0 (uniform count)
   static BigInteger CountBound(int[] S, int[] a, BigInteger D, int R) {
-    BigInteger N = 1; for (int it = 0; it < 100000; it++) { var C = Coords(S, a, D * N, R).Count; BigInteger P2 = BigInteger.Pow(R, C); if (P2 <= N) return N; N = P2; if (N.GetBitLength() > 4000) return N; } return N;
+    BigInteger N = 1; for (int it = 0; it < 100000; it++) { var C = Coords(S, a, D * N, R).Count; BigInteger P2 = BigInteger.Pow(R, C); if (P2 <= N) return N; N = P2; if (N.GetBitLength() > 4000) throw new InvalidOperationException("CountBound: size guard reached, no bound is proved"); } throw new InvalidOperationException("CountBound: iteration guard reached, no bound is proved");
   }
   // ---- integral LLL (Cohen 2.6.7), basis rows b[0..n-1], delta = 3/4
   static void Lll(BigInteger[][] b) {
