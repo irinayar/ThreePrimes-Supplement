@@ -1,0 +1,4 @@
+Monday 2026-12-07 23:48 (Phoenix) console outputs of scan_m.py (lines truncated by the program to 60 characters; runs at 23:43 and 23:47)
+Run 1 (pair {2,3}, r = 0.01, m = 27..60): every m from 27 to 59 'stuck'; m = 27: digits [1, 2, 4], 6 bad pairs, 8 edges; m = 59: 58.0 s; m = 60: 'too many digits (124)'.
+Run 2 (pairs {2,5} and {3,5}, r = 0.01, m = 24..40): 'stuck' for both pairs at every m; at m = 24 the pair {2,5} keeps digits [1, 2, 3, 5].
+The program scan_m.py in this folder is the version of run 2 (it prints the pairs {2,5}, {3,5}); run 1 printed cg.run(2, 3, m, r, 2).

@@ -1,0 +1,33 @@
+Tuesday 2026-12-08 09:39 (Phoenix) console outputs, as printed (09:29-09:37 Phoenix)
+
+Exact (cf_graph_wide_exact.py LMAX m r_num r_den 2 3; cf_graph_exact.py for the triple stage alone):
+LMAX=2 m=2 r=3/20 {2,3}: CERTIFIED at stage 2 (eventually periodic: [(1, 1, 1, 1), (1, 1, 7, 1), (1, 1, 8, 1), (1, 7, 1, 1), (1, 8, 1, 1), (7, 1, 1, 7), (8, 1, 1, 8)]), digits [1, 6, 7, 8], smallest slack 2.031e-05, cut down 0.000020311427
+LMAX=2 m=4 r=7/100 {2,3}: CERTIFIED at stage 2 (eventually periodic: [(1, 1, 1, 1)]), digits [1], smallest slack 0.000299, cut down 0.000298959022
+LMAX=2 m=4 r=7/100 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (2, 2)]), smallest slack 0.000299, cut down 0.000298959022   [cf_graph_exact.py]
+LMAX=2 m=34 r=1/200 {2,3}: CERTIFIED at stage 2 (eventually periodic: [(1, 1, 4, 1), (1, 1, 7, 1), (1, 4, 1, 1), (1, 7, 1, 1), (4, 1, 1, 4), (7, 1, 1, 7)]), digits [1, 3, 4, 7], smallest slack 7.226e-05, cut down 0.000072257192
+LMAX=2 m=35 r=1/200 {2,3}: not certified: digits [1, 3, 4, 7], 8 vertices
+LMAX=2 m=30 r=1/200 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (1, 4), (4, 1)]), smallest slack 7.23e-05, cut down 0.000072257192   [cf_graph_exact.py]
+
+Floating point (cf_elim_graph.py, triple stage):
+LMAX=2 m=4 r=0.07 {2,3}: SUCCESS (only cycles without branching: eventually periodic) [(1, 1), (2, 2)]
+LMAX=2 m=2 r=0.15 {2,3}: stuck: digits [1, 6, 7, 8], 7 bad pairs, 10 edges
+
+Floating point (cf_graph_wide.py 2 m r 2 3), five-term windows:
+r=0.2 m=2: no output within timeout 60 s and 100 s (killed)
+m=13 r=0.02: wide stuck: digits [1, 2, 3, 5], 12 vertices, 21 edges
+m=6 r=0.05: wide stuck: digits [1, 3], 9 vertices, 14 edges
+m=3 r=0.1: wide stuck: digits [1, 2, 4, 5, 6, 12], 6 vertices, 8 edges
+m=2 r=0.12: WIDE SUCCESS (cycles only) [(1, 1, 1, 1)]          (bound 24, already known)
+m=4 r=0.08: wide stuck: digits [1, 2, 10], 6 vertices, 7 edges
+m=3 r=0.09: WIDE SUCCESS (cycles only) [(1, 1, 1, 1)]          (bound 391/9, already known)
+m=2 r=0.13: WIDE SUCCESS (cycles only)                          (bound 287/13, already known)
+m=2 r=0.15: WIDE SUCCESS (cycles only) [(1, 1, 1, 1), (1, 1, 7, 1), (1, 1, 8, 1), (1, 7, 1, 1), (1, 8, 1, 1), (7, 1, 1, 7), (8, 1, 1, 8)]
+m=2 r=0.14: WIDE SUCCESS (cycles only)                          (bound 143/7 with {2,5}, already known)
+m=4 r=0.07: WIDE SUCCESS (cycles only) [(1, 1, 1, 1)]
+m=40 r=0.005: wide stuck: digits [1, 3, 4, 6, 7], 18 vertices, 24 edges
+m=3 at r=0.15, 0.14, 0.13, 0.12: wide stuck (8910, 2106, 918, 290 vertices)
+m=4 r=0.09: wide stuck: digits [1, 2, 5, 9, 10, 11, 17, 18], 22 vertices
+m=5 r=0.07: wide stuck: digits [1, 2, 3, 15], 5 vertices, 6 edges
+
+scan_wide.py 0.04 6 30 2 3: m=6..13 wide stuck (m=6: digits [1, 3], 7 vertices; m=13: 69.2 s; then time cap)
+scan_wide.py 0.005 17 60 2 3: m=17..30 'triples: SUCCESS' (stage 1 pruned graph empty); m=31..34 WIDE SUCCESS (cycles only); m=35..60 wide stuck (m=35: digits [1, 3, 4, 7], 8 vertices, 10 edges)

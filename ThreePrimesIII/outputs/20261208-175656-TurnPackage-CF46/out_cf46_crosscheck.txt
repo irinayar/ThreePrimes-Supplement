@@ -1,0 +1,4 @@
+certified at 4000: 3844  at 5200: 5006  agree on common prefix: True
+first 25 partial quotients: [1, 3, 1, 6, 4, 3, 32, 1, 2, 1, 1, 8, 1, 9, 1, 1, 1, 1, 3, 5, 1, 8, 9, 14, 4]
+float CF (12 terms): [1, 3, 1, 6, 4, 3, 32, 1, 2, 1, 1, 8] agree: True
+count >= 46 among a_1..a_5005 at 5200 digits: 154

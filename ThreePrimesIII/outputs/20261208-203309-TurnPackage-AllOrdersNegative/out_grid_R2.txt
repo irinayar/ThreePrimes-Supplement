@@ -1,0 +1,6 @@
+r = 1/5: sup over the grid of R2(u) for u in (1, 4.2]: 19.000000 at u = 4.000000
+r = 1/10: sup over the grid of R2(u) for u in (1, 9.2]: 80.999280 at u = 8.999920
+r = 3/20: sup over the grid of R2(u) for u in (1, 5.8]: 32.333333 at u = 4.882360
+r = 1/20: sup over the grid of R2(u) for u in (1, 19.2]: 360.996200 at u = 18.999800
+r = 1/50: sup over the grid of R2(u) for u in (1, 49.2]: 2400.998530 at u = 48.999970
+r = 1/100: sup over the grid of R2(u) for u in (1, 99.2]: 9800.870310 at u = 98.998690

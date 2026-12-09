@@ -1,0 +1,7 @@
+certified partial quotients: 2470 ; convergent indices used: 1..2467; candidates: 8703
+pair {2,5} r=1/5: best all-orders two-level ratio 15.998902 at k=141 (digits 72), u=3.999725622; sup S(r) of the order-0 window: see Table 9
+pair {2,5} r=3/20: best all-orders two-level ratio 32.333333 at k=3 (digits 2), u=5.301948029; sup S(r) of the order-0 window: see Table 9
+pair {2,5} r=1/10: best all-orders two-level ratio 80.977063 at k=1701 (digits 880), u=8.997451454; sup S(r) of the order-0 window: see Table 9
+pair {2,5} r=1/20: best all-orders two-level ratio 360.824133 at k=1440 (digits 747), u=18.990743847; sup S(r) of the order-0 window: see Table 9
+pair {2,5} r=1/50: best all-orders two-level ratio 2399.258900 at k=1474 (digits 766), u=48.964467352; sup S(r) of the order-0 window: see Table 9
+pair {2,5} r=1/100: best all-orders two-level ratio 9799.000000 at k=61 (digits 31), u=98.350766977; sup S(r) of the order-0 window: see Table 9

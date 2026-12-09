@@ -1,0 +1,37 @@
+certified partial quotients: 1157 (a_0..a_1156); max 1695 at index 437
+partial quotients >= 46 among a_1..a_1156: 30 (Gauss-Kuzmin expectation 35.9)
+  >= 55: 24 (expectation 30.1)
+  >= 70: 21 (expectation 23.7)
+k (index of the convergent), a_(k+1), j, j^2 g, certified, larger level base, digits of q_k, log10 of smaller level
+118 62 7 1.362466 True 3 61 8.378e+121
+150 170 10 1.022511 True 3 80 8.218e+160
+168 113 9 1.236608 True 3 89 9.525e+178
+220 71 7 1.184680 True 3 116 1.184e+232
+257 127 9 1.103584 True 2 135 1.527e+271
+331 49 6 1.252075 True 2 170 -
+344 46 6 1.340412 True 3 177 -
+352 52 6 1.193806 True 3 181 -
+373 60 6 1.031261 True 2 193 -
+394 164 10 1.060323 True 3 202 -
+436 1695 32 1.053487 True 3 226 -
+453 354 15 1.106500 True 2 236 -
+475 170 10 1.023182 True 2 249 -
+505 149 10 1.158187 True 2 265 -
+511 83 7 1.019082 True 2 268 -
+578 52 6 1.203414 True 3 305 -
+610 58 6 1.063276 True 3 323 -
+626 133 9 1.061311 True 3 333 -
+629 151 10 1.147669 True 2 337 -
+663 79 7 1.057299 True 2 353 -
+665 78 7 1.073930 True 2 355 -
+679 52 6 1.190959 True 2 363 -
+735 1440 29 1.018746 True 2 387 -
+801 209 12 1.196127 True 2 421 -
+873 80 7 1.059454 True 2 458 -
+904 54 6 1.138097 True 3 473 -
+962 85 8 1.297659 True 3 501 -
+964 771 22 1.093955 True 3 503 -
+982 162 10 1.069114 True 3 512 -
+1107 72 7 1.185667 True 2 572 -
+all certified: True; count 30
+largest: k=1107, q_k has 572 digits, so the smaller level is about 10^(c*10^1142) (log10 of log10 about 1142.00)

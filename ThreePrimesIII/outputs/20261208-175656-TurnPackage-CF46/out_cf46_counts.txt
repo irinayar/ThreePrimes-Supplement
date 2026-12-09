@@ -1,0 +1,16 @@
+N = 5005  P(a>=46) = 0.031027
+first 500 partial quotients: 13 >= 46, expected 15.5
+first 1000 partial quotients: 29 >= 46, expected 31.0
+first 1500 partial quotients: 41 >= 46, expected 46.5
+first 2000 partial quotients: 58 >= 46, expected 62.1
+first 2500 partial quotients: 71 >= 46, expected 77.6
+first 3000 partial quotients: 89 >= 46, expected 93.1
+first 3500 partial quotients: 106 >= 46, expected 108.6
+first 4000 partial quotients: 117 >= 46, expected 124.1
+first 4500 partial quotients: 138 >= 46, expected 139.6
+first 5000 partial quotients: 154 >= 46, expected 155.1
+first 5005: 154, expected 155.3
+largest partial quotients (index: value): [(9529, 1611), (2911, 1876), (2501, 3796), (1695, 437), (1622, 1903), (1440, 736)]
+Khinchin-type check: geometric mean of a_1..a_N = 2.7177 (Khinchin constant 2.6854)
+
+log(q_N)/N = 1.1947 (Levy constant pi^2/(12 log 2) = 1.1866)
