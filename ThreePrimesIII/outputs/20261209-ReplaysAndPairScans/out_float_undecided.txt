@@ -1,0 +1,26 @@
+LMAX=2 m=2 r=3/20 {3,5}: not certified: digits [1, 2, 3, 4, 5, 10, 11, 12, 13], 2117 vertices
+LMAX=2 m=3 r=3/20 {2,3}: not certified: digits [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 20, 21, 22, 23, 24, 25, 32, 33, 34, 35, 36, 47, 48, 49], 8910 vertices
+LMAX=2 m=3 r=3/20 {2,5}: TIMEOUT(120s)
+LMAX=2 m=3 r=3/20 {3,5}: TIMEOUT(120s)
+LMAX=2 m=3 r=13/100 {2,3}: not certified: digits [1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 14, 21, 22], 918 vertices
+LMAX=2 m=3 r=13/100 {2,5}: not certified: digits [1, 2, 3, 4, 5, 6, 7, 8, 9, 13, 14, 15, 16, 17, 25, 26, 27], 9155 vertices
+LMAX=2 m=3 r=13/100 {3,5}: TIMEOUT(120s)
+LMAX=2 m=2 r=7/50 {3,5}: not certified: digits [1, 2, 3, 4, 5, 10, 11, 12, 13], 953 vertices
+LMAX=2 m=3 r=7/50 {2,3}: not certified: digits [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 20, 21, 22, 23, 32, 33, 34], 2106 vertices
+LMAX=2 m=3 r=7/50 {2,5}: TIMEOUT(120s)
+LMAX=2 m=3 r=7/50 {3,5}: TIMEOUT(120s)
+LMAX=2 m=4 r=1/10 {2,3}: not certified: digits [1, 2, 4, 5, 6, 9, 10, 11, 12, 17, 18, 19], 223 vertices
+LMAX=2 m=4 r=1/10 {2,5}: not certified: digits [1, 2, 3, 4, 5, 6, 7, 11, 12, 13, 14, 21, 22, 23], 1025 vertices
+LMAX=2 m=4 r=1/10 {3,5}: TIMEOUT(120s)
+LMAX=2 m=4 r=13/100 {2,3}: TIMEOUT(120s)
+LMAX=2 m=4 r=13/100 {2,5}: TIMEOUT(120s)
+LMAX=2 m=2 r=1/5 {2,3}: TIMEOUT(120s)
+LMAX=2 m=2 r=1/5 {2,5}: TIMEOUT(120s)
+LMAX=2 m=2 r=1/5 {3,5}: TIMEOUT(120s)
+LMAX=2 m=3 r=1/5 {2,3}: TIMEOUT(120s)
+LMAX=2 m=3 r=1/5 {2,5}: TIMEOUT(120s)
+LMAX=2 m=3 r=1/5 {3,5}: TIMEOUT(120s)
+LMAX=2 m=4 r=1/5 {2,3}: TIMEOUT(120s)
+LMAX=2 m=4 r=1/5 {2,5}: TIMEOUT(120s)
+LMAX=2 m=4 r=1/5 {3,5}: TIMEOUT(120s)
+FINISHED

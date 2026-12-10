@@ -1,0 +1,19 @@
+PASS LMAX=15 {2,3} D=[16, 17, 18]: 3894 values, all outside G; smallest distance cut down 0.003577779333
+PASS LMAX=15 {2,3} D=[17, 18]: 2668 values, all outside G; smallest distance cut down 0.004864524396
+PASS LMAX=15 {2,3} D=[28, 29]: 4252 values, all outside G; smallest distance cut down 0.000960026480
+PASS LMAX=2 {2,3} D=[7, 8, 9]: 60 values, all outside G; smallest distance cut down 0.005123211528
+FAIL convergent d=43
+FAIL sign change d=7 l=7 m=50
+PASS LMAX=15 {2,5} D=[20, 21, 22, 23]: 6488 values, all outside G; smallest distance cut down 0.001118574883
+PASS LMAX=15 {2,5} D=[21, 22, 23]: 4974 values, all outside G; smallest distance cut down 0.001150494618
+PASS LMAX=15 {2,5} D=[22, 23]: 3388 values, all outside G; smallest distance cut down 0.001177817199
+PASS LMAX=15 {2,5} D=[34, 35, 36, 37]: 10520 values, all outside G; smallest distance cut down 0.000085112116
+PASS LMAX=15 {2,5} D=[35, 36, 37]: 7998 values, all outside G; smallest distance cut down 0.000089288087
+PASS LMAX=15 {2,5} D=[36, 37]: 5404 values, all outside G; smallest distance cut down 0.000093088965
+PASS LMAX=15 {3,5} D=[25, 26, 27, 28]: 7928 values, all outside G; smallest distance cut down 0.004894815117
+PASS LMAX=15 {3,5} D=[26, 27, 28, 29]: 8216 values, all outside G; smallest distance cut down 0.001856244501
+PASS LMAX=15 {3,5} D=[27, 28, 29]: 6270 values, all outside G; smallest distance cut down 0.001871030526
+PASS LMAX=15 {3,5} D=[28, 29]: 4252 values, all outside G; smallest distance cut down 0.001884124313
+PASS LMAX=15 {3,5} D=[43, 44, 45, 46]: 13112 values, all outside G; smallest distance cut down 0.001098772268
+PASS LMAX=15 {3,5} D=[44, 45, 46]: 9942 values, all outside G; smallest distance cut down 0.001100882576
+PASS LMAX=15 {3,5} D=[45, 46]: 6700 values, all outside G; smallest distance cut down 0.001102840298

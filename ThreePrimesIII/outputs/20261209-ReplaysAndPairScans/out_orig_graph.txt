@@ -1,0 +1,10 @@
+LMAX=2 m=1 r=1/5 {2,3}: CERTIFIED (eventually periodic: [(4, 4)]), smallest slack 0.00219, cut down 0.002188372355
+LMAX=2 m=2 r=13/100 {2,5}: CERTIFIED (eventually periodic: [(1, 1)]), smallest slack 6.08e-05, cut down 0.000060771168
+LMAX=2 m=2 r=7/50 {2,5}: CERTIFIED (eventually periodic: [(1, 1), (4, 4), (10, 10)]), smallest slack 9.56e-05, cut down 0.000095574017
+LMAX=2 m=3 r=2/25 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (2, 2)]), smallest slack 0.000137, cut down 0.000136688235
+LMAX=2 m=3 r=9/100 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (2, 2)]), smallest slack 0.000674, cut down 0.000674349743
+LMAX=2 m=4 r=7/100 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (2, 2)]), smallest slack 0.000299, cut down 0.000298959022
+LMAX=2 m=5 r=1/20 {2,3}: CERTIFIED (eventually periodic: [(1, 1)]), smallest slack 1.71e-05, cut down 0.000017066074
+LMAX=2 m=12 r=1/50 {2,3}: CERTIFIED (eventually periodic: [(2, 2), (3, 3)]), smallest slack 5.77e-06, cut down 0.000005765347
+LMAX=2 m=26 r=1/100 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (1, 4), (4, 1)]), smallest slack 3.04e-05, cut down 0.000030370885
+LMAX=2 m=30 r=1/200 {2,3}: CERTIFIED (eventually periodic: [(1, 1), (1, 4), (4, 1)]), smallest slack 7.23e-05, cut down 0.000072257192
