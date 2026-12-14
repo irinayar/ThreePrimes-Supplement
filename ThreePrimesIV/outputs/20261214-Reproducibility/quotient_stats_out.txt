@@ -1,0 +1,18 @@
+quotients {('2', '3'): 1905, ('2', '5'): 1932, ('3', '5'): 1907} total 5744
+k=    2 observed  3448 expected   3360.0 z= 1.52
+k=    3 observed  2454 expected   2384.0 z= 1.43
+k=    5 observed  1554 expected   1510.9 z= 1.11
+k=   10 observed   783 expected    789.8 z=-0.24
+k=   30 observed   261 expected    271.7 z=-0.65
+k=  100 observed    88 expected     82.5 z= 0.61
+k=  300 observed    33 expected     27.6 z= 1.03
+k= 1000 observed    15 expected      8.3 z= 2.33
+k= 3000 observed     3 expected      2.8 z= 0.14
+k=10000 observed     1 expected      0.8 z= 0.19
+chi-square 13.93 (9 d.f.)
+('2', '3') n 1905 max 9529 P(max >= observed) 0.251
+   quotients >= 100 at 27 positions, mean gap 67.4, largest gap 230
+('2', '5') n 1932 max 12763 P(max >= observed) 0.196
+   quotients >= 100 at 30 positions, mean gap 65.7, largest gap 443
+('3', '5') n 1907 max 1557 P(max >= observed) 0.829
+   quotients >= 100 at 31 positions, mean gap 61.7, largest gap 242

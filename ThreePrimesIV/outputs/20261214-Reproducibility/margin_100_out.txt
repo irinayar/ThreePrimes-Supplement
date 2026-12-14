@@ -1,0 +1,25 @@
+anchors 161218 levels 161218
+neighbourhood sizes {1: 161001, 2: 196, 3: 12, 4: 2, 5: 4, 6: 2, 7: 1} components 161218 cut 8
+scores of the first six anchors: [(0.0, '2^(1^2)'), (0.0, '3^(1^2)'), (0.0, '5^(1^2)'), (0.0, '2^(2^2)'), (0.0, '3^(2^2)'), (0.0, '2^(3^2)')]
+top scores for anchors q > 16:
+   1876999.000000000000   anchor 5^(2^2)  (ln q = 6.4)
+   367599.000000000000   anchor 5^(4^2)  (ln q = 25.8)
+   351099.000000000000   anchor 2^(15^2)  (ln q = 156.0)
+   340499.000000000000   anchor 3^(7^2)  (ln q = 53.8)
+   233500.904515049770   anchor 3^(6^2)  (ln q = 39.6)
+   218199.000000000000   anchor 5^(3^2)  (ln q = 14.5)
+   72999.000000000000   anchor 5^(9^2)  (ln q = 130.4)
+   61300.718698090757   anchor 5^(19^2)  (ln q = 581.0)
+   11100.009800202315   anchor 2^(6^2)  (ln q = 25.0)
+   9599.000000000000   anchor 3^(50^2)  (ln q = 2746.5)
+   9399.000000000000   anchor 5^(15^2)  (ln q = 362.1)
+   8899.000000000000   anchor 3^(36273^2)  (ln q = 1445477727.7)
+MARGINS (smallest relative margin of any decision; count of comparisons; exact equalities):
+   merge s<=ce              min margin 3.193e-12  comparisons 9909827  exact equalities 0
+   break s>=mC              min margin 2.500e-07  comparisons 9910519  exact equalities 0
+   start s>=1               min margin 1.000e+01  comparisons 174976  exact equalities 0
+   start s<m                min margin 1.000e-02  comparisons 175193  exact equalities 0
+   cut e>=mC                min margin 2.624e-03  comparisons 217  exact equalities 0
+   nbhd diff<=lnW+0.001     min margin 2.047e-03  comparisons 258  exact equalities 0
+   nbhd first level outside min margin 1.083e-03  comparisons 161217  exact equalities 0
+number of anchors with score > m-1: 114

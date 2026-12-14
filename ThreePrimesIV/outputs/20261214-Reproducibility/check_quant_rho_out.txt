@@ -1,0 +1,16 @@
+Part 1: guaranteed bound, cut down to two decimals (lambda = 2.67/A)
+rho \ A   1e3      1e4      1e6
+   3         8.09     8.69     8.96    rho^2 = 9
+   4        14.20    15.40    15.93    rho^2 = 16
+   9        69.68    77.19    80.60    rho^2 = 81
+  19       303.14   341.40   358.98    rho^2 = 361
+  49      1963.40  2251.69  2385.57    rho^2 = 2401
+  99      7874.45  9140.33  9732.60    rho^2 = 9801
+
+Part 2: convergents with a >= 300 (33 numbers of quotients, two orders of the bases = 66 per radius)
+rho= 3  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 8.9582 (a=771, bases (2, 3), g=22, u=2.986060)  rho^2 = 9
+rho= 4  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 15.9955 (a=9529, bases (2, 3), g=87, u=3.998870)  rho^2 = 16
+rho= 9  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 80.4570 (a=311, bases (2, 5), g=18, u=8.939663)  rho^2 = 81
+rho=19  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 358.1714 (a=2911, bases (2, 3), g=70, u=18.851127)  rho^2 = 361
+rho=49  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 2395.5124 (a=1098, bases (2, 5), g=45, u=48.888008)  rho^2 = 2401
+rho=99  pairs 66  rho*u >= guaranteed: True  all in list: True  best rho*u = 9735.0212 (a=386, bases (2, 5), g=29, u=98.333547)  rho^2 = 9801

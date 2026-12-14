@@ -1,0 +1,2 @@
+orientation 5 2: candidates tested 337241, pairs found 5043, uncertified decisions 0, file pairs_5_2.txt sha256 1217df898796bb08a75a84373cc28303f8f31714c0a1c5f1c847a168d2d52db7
+list: 5043 pairs of this orientation, equal: True

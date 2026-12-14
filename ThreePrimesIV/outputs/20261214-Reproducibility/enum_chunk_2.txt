@@ -1,0 +1,2 @@
+orientation 3 2: candidates tested 298733, pairs found 6133, uncertified decisions 0, file pairs_3_2.txt sha256 14df2eae26e634179f9cc8f532bcac18a1e99785313da2f31c843dfa8e33896d
+list: 6133 pairs of this orientation, equal: True

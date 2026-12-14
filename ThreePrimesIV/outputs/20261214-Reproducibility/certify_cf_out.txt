@@ -1,0 +1,7 @@
+theta = sqrt(ln 3 / ln 2): certified quotients 1908 (last denominator ~1e1002), decimal quotients 1906, common prefix identical: True, all certified up to the cutoff: True
+theta = sqrt(ln 5 / ln 2): certified quotients 1936 (last denominator ~1e1003), decimal quotients 1933, common prefix identical: True, all certified up to the cutoff: True
+theta = sqrt(ln 2 / ln 3): certified quotients 1910 (last denominator ~1e1002), decimal quotients 1907, common prefix identical: True, all certified up to the cutoff: True
+theta = sqrt(ln 5 / ln 3): certified quotients 1911 (last denominator ~1e1002), decimal quotients 1908, common prefix identical: True, all certified up to the cutoff: True
+theta = sqrt(ln 2 / ln 5): certified quotients 1937 (last denominator ~1e1003), decimal quotients 1933, common prefix identical: True, all certified up to the cutoff: True
+theta = sqrt(ln 3 / ln 5): certified quotients 1912 (last denominator ~1e1002), decimal quotients 1908, common prefix identical: True, all certified up to the cutoff: True
+all six certified and identical: True  time 6.4 s

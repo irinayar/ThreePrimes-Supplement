@@ -1,0 +1,5 @@
+orientation 2 5 quotients 1936 candidates so far 635975 time 142 s
+orientation 3 5 quotients 1911 candidates so far 1093297 time 237 s
+orientation 5 5 quotients 1912 candidates so far 1589125 time 340 s
+independent enumeration: 30287 pairs, list: 30287 pairs, equal: True; uncertified decisions: 0; candidates tested: 1589125
+only in the new enumeration: []  only in the list: []
