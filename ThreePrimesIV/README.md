@@ -35,3 +35,7 @@ Run `python -I enumerate_cert_chunk.py ORI ../data/pairs_ratio99_b1e1000.txt` fo
 | 5 | (5,3) | 158587 | 3952 | 0 | `2c1d8c463043a197e42a6e200e88d81a8e326643c1116bd786416a92b1c82ca4` | 14.6 s elapsed, peak working set 27 MB |
 
 The six counts add up to 30,287 pairs and 1,589,125 candidates. The cluster runs took 46.3 s / 120 MB (r = 1/50) and 65.3 s / 121 MB (r = 1/100).
+
+## Independent recheck of the type-(ii) Gauss-measure expectation (17 December 2026)
+
+`ThreePrimesIV/programs/gauss_type2_recheck.py` (needs `numpy`, unlike the programs above) reconstructs the double integral behind the type-(i) and type-(ii) expectations of the article's "The Gauss measure" paragraph directly from its stated definitions, and validates the method against the article's own confirmed type-(i) probabilities (0.1449, 0.1974, 0.2020 -- reproduced to 4-5 significant figures) before trusting it for type (ii). Result (`ThreePrimesIV/outputs/20261217-TypeIICheck/gauss_type2_recheck_out.txt`): the combined type-(ii) expectation is about **949.4**, not the **948.1/948.2** printed in the article (from a different program, `types99.py`, not in this repository). This followed from ChatGPT's audit of 17 December 2026, which independently computed an alternative value (949.4837842) and asked for the unrounded source rather than accepting an earlier, incorrect "harmless rounding" explanation. The article has been corrected accordingly; the root cause of `types99.py`'s discrepancy is not identified.

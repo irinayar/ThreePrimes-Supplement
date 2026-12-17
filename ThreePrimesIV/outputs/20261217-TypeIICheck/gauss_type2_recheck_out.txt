@@ -1,0 +1,13 @@
+=== validation: type (i) probability P(M in [1/c2,1/c1]) ===
+(article's printed values: 0.1449, 0.1974, 0.2020)
+  23: P = 0.144862
+  25: P = 0.197369
+  35: P = 0.201995
+
+=== type (ii): per-orientation and combined expectation ===
+(article's printed per-orientation values: 190.0/190.1, 159.2/159.2, 124.8/124.8;
+ combined total printed as 948.1 (sum of rounded) / 948.2 (used downstream))
+  23: I = 0.199772  per-orientation = 190.2827  pair total = 380.5654
+  25: I = 0.165031  per-orientation = 159.4204  pair total = 318.8408
+  35: I = 0.131113  per-orientation = 125.0161  pair total = 250.0323
+  COMBINED TOTAL (all three pairs, both orientations each) = 949.4384
