@@ -1,0 +1,17 @@
+=== Part 1: the log-gap formula (correct vs. the earlier buggy draft) ===
+convergent a/b of sqrt(ln3/ln2): a=105640, b=83911
+correct formula  |b*beta-a|*(b*beta+a)*ln(p)     = 0.18414390696657679220307256807889068571459389133665
+direct |b^2*ln(pp) - a^2*ln(p)|                   = 0.18414390696657679220307256807889068571460130419025
+buggy formula (extra factor b)                    = 15451.69937747242521055202226006779632899728801595
+ratio buggy/correct = 83911.0  (should equal b = 83911)
+
+=== Part 2: rounding k = round(sqrt(ln3/g)) drives k^2*g -> ln(3) ===
+g=0.01       k=10     k^2*g=1.000000  u=2.718282  |k^2*g-ln3|=0.098612  bound sqrt(g*ln3)+g/4=0.107315  OK
+g=0.001      k=33     k^2*g=1.089000  u=2.971301  |k^2*g-ln3|=0.009612  bound sqrt(g*ln3)+g/4=0.033395  OK
+g=0.0001     k=105    k^2*g=1.102500  u=3.011686  |k^2*g-ln3|=0.003888  bound sqrt(g*ln3)+g/4=0.010506  OK
+g=1e-05      k=331    k^2*g=1.095610  u=2.991007  |k^2*g-ln3|=0.003002  bound sqrt(g*ln3)+g/4=0.003317  OK
+
+=== Part 3: zone-merging arithmetic at r=1/5, u near 3 ===
+u=2.950000: zone(q')=[0.5900,2.3600]  overlaps zone(q, order0)=(0.2, 0.8): True  overlaps zone(q, order1)=(1.2, 1.8): True  three zones merge: True  (K bound = 13.999999999999998 if merged)
+u=3.000000: zone(q')=[0.6000,2.4000]  overlaps zone(q, order0)=(0.2, 0.8): True  overlaps zone(q, order1)=(1.2, 1.8): True  three zones merge: True  (K bound = 13.999999999999998 if merged)
+u=3.011686: zone(q')=[0.6023,2.4093]  overlaps zone(q, order0)=(0.2, 0.8): True  overlaps zone(q, order1)=(1.2, 1.8): True  three zones merge: True  (K bound = 13.999999999999998 if merged)
