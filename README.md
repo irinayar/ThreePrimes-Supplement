@@ -123,3 +123,14 @@ Changes made for this public copy: `edit_smallr.py` is replaced by `smallr_bound
 ## ThreePrimesIV (programs, data and recorded outputs of 12 to 14 December 2026)
 
 The directory `ThreePrimesIV/` holds the programs, the list of 30,287 pairs of levels with ratio up to 99 (`ThreePrimesIV/data/pairs_ratio99_b1e1000.txt`), the six-piece replay of the integer enumeration with the SHA-256 of each piece, the cluster scans at the radii 1/50 and 1/100 with the recorded margins of every comparison, and the checks of the quantitative forms of the propositions on partial quotients: see `ThreePrimesIV/README.md`. Python 3, standard library only. All by one agent family; not independently replayed yet.
+
+## ThreePrimesIIIJournal (programs and recorded outputs of 18 December 2026)
+
+The directory `ThreePrimesIIIJournal/` holds the two independent numeric checks supporting
+`ThreePrimesIIIJournal.tex`, the trimmed journal draft combining the three-base diagonal-density
+theorem with the witness-constant bound of ThreePrimesIII: the margins in the proof of `K >= (2-r)/r`
+(Theorem "eventual lower bound for K"), and the log-gap formula and zone-merging arithmetic behind
+the conditional `K >= 14` remark of its Concluding remarks, including the correction of a formula
+error caught by ChatGPT. See `ThreePrimesIIIJournal/README.md`. Python 3 with `mpmath`. Written and
+run by Claude; not independently replayed.
+
